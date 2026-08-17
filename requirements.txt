@@ -1,0 +1,9 @@
+gradio>=5.0,<6
+faster-whisper>=1.0.3
+numpy<3
+yt-dlp>=2024.8.6
+
+# Apple Silicon only: GPU-accelerated backend via Metal, auto-detected and
+# used instead of CPU-only faster-whisper when present. Skipped by pip on
+# Linux/Windows/Intel Mac (e.g. Docker/Hugging Face Spaces) via this marker.
+mlx-whisper>=0.4.0; sys_platform == "darwin" and platform_machine == "arm64"
