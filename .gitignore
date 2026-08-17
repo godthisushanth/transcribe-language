@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Gradio
+gradio_cached_examples/
+.gradio/
+flagged/
+
+# Model cache (faster-whisper / huggingface hub downloads)
+models/
+.cache/
+
+# OS
+.DS_Store
+
+# Temp/output files
+*.wav
+*.srt
+*.tmp
